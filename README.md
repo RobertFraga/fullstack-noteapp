@@ -14,19 +14,20 @@ This project is a solid foundation for any full-stack app using **React + Django
 
 ## ✨ Features
 
-- 🔐 **User Authentication (JWT)** – secure login & signup using DRF SimpleJWT  
-- 🗒️ **CRUD Notes** – create, read, update, and delete notes  
-- ⚡ **RESTful API** – clean, modular Django REST Framework backend  
-- 🎨 **React Frontend** – responsive UI built with TailwindCSS  
-- 🧩 **Reusable Components** – modular design for easy scaling  
-- 🗄️ **SQLite by default** – easy setup, configurable for PostgreSQL/MySQL  
-- 🚀 **Production ready** – React build easily served by Django  
+- 🔐 **User Authentication (JWT)** – secure login & signup using DRF SimpleJWT
+- 🗒️ **CRUD Notes** – create, read, update, and delete notes
+- ⚡ **RESTful API** – clean, modular Django REST Framework backend
+- 🎨 **React Frontend** – responsive UI built with TailwindCSS
+- 🧩 **Reusable Components** – modular design for easy scaling
+- 🗄️ **SQLite by default** – easy setup, configurable for PostgreSQL/MySQL
+- 🚀 **Production ready** – React build easily served by Django
 
 ---
 
 ## 🧰 Tech Stack
 
 ### Frontend
+
 - ReactJS (Vite or CRA)
 - TailwindCSS
 - Axios
@@ -34,6 +35,7 @@ This project is a solid foundation for any full-stack app using **React + Django
 - JWT (stored in localStorage)
 
 ### Backend
+
 - Django
 - Django REST Framework (DRF)
 - djangorestframework-simplejwt
@@ -74,6 +76,7 @@ fullstack-noteapp/
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
+
 ```bash
 git clone https://github.com/<your-username>/fullstack-noteapp.git
 cd fullstack-noteapp
@@ -91,26 +94,31 @@ source venv/bin/activate   # macOS/Linux
 ```
 
 Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
 
 If no file yet, manually install:
+
 ```bash
 pip install django djangorestframework djangorestframework-simplejwt
 ```
 
 Run migrations:
+
 ```bash
 python manage.py migrate
 ```
 
 Create superuser (optional):
+
 ```bash
 python manage.py createsuperuser
 ```
 
 Run the server:
+
 ```bash
 python manage.py runserver
 ```
@@ -123,6 +131,7 @@ Your Django API will be available at:
 ### 3️⃣ Frontend Setup (React)
 
 In a new terminal:
+
 ```bash
 cd client/react-app
 npm install
@@ -138,11 +147,11 @@ Make sure your API URL (or proxy) points to the Django backend.
 
 ## 🔐 Authentication Flow
 
-1. User signs up via React form → POST to `/api/register/`  
-2. User logs in → receives **access** and **refresh** JWT tokens  
-3. Tokens are stored in **localStorage**  
-4. Protected routes and actions (CRUD) require valid token  
-5. React automatically refreshes the token when it expires  
+1. User signs up via React form → POST to `/api/register/`
+2. User logs in → receives **access** and **refresh** JWT tokens
+3. Tokens are stored in **localStorage**
+4. Protected routes and actions (CRUD) require valid token
+5. React automatically refreshes the token when it expires
 
 **Example endpoints:**
 | Method | Endpoint | Description |
@@ -159,16 +168,17 @@ Make sure your API URL (or proxy) points to the Django backend.
 
 ## 💡 Usage
 
-1. Register a new account or log in  
-2. Create notes from the dashboard  
-3. Edit or delete existing notes  
-4. Log out to invalidate the session  
+1. Register a new account or log in
+2. Create notes from the dashboard
+3. Edit or delete existing notes
+4. Log out to invalidate the session
 
 ---
 
 ## 🧠 Development Tips
 
 - Update CORS settings in `settings.py`:
+
   ```python
   INSTALLED_APPS = [
       ...,
@@ -182,6 +192,7 @@ Make sure your API URL (or proxy) points to the Django backend.
 
   CORS_ALLOW_ALL_ORIGINS = True
   ```
+
 - Update your `urls.py` to include API routes:
   ```python
   path("api/", include("notes.urls")),
@@ -209,16 +220,17 @@ Then copy the `/build` folder to your Django `static/` or configure Django to se
 Contributions are welcome!
 
 To contribute:
-1. Fork this repository  
-2. Create a feature branch  
+
+1. Fork this repository
+2. Create a feature branch
    ```bash
    git checkout -b feature/my-feature
    ```
-3. Commit changes  
+3. Commit changes
    ```bash
    git commit -m "Added my feature"
    ```
-4. Push to your fork and create a Pull Request  
+4. Push to your fork and create a Pull Request
 
 ---
 
@@ -231,8 +243,8 @@ This project is licensed under the **MIT License**
 
 ## 📬 Contact
 
-- **GitHub:** [@boogey](https://github.com/boogey)
-- **Project Repo:** [Fullstack NoteApp](https://github.com/boogey/fullstack-noteapp)
+- **GitHub:** [@William](https://github.com/RobertFraga)
+- **Project Repo:** [Fullstack NoteApp](https://github.com/RobertFraga/fullstack-noteapp)
 
 ---
 
